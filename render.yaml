@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: blockchain-flask
+    env: python
+    buildCommand: ""
+    startCommand: python server.py
+    envVars:
+      - key: INFURA_API_KEY
+        sync: false
+      - key: PRIVATE_KEY
+        sync: false
+      - key: CONTRACT_ADDRESS
+        sync: false
